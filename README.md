@@ -231,5 +231,5 @@ If you like this project:
 * 🍴 Fork and contribute
 * 🧠 Share feedback
 
-tell me 👍
+
 ```
